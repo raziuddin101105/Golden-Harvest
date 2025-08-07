@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Harvest Dry Fruits</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</head>
+<style>
+  img{
+      width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 5px;
+  }
+  .hh{
+    height: 90px;
+    width: 90px;
+  }
+  .card{
+    background-color: #b5651d;
+    color: #fffdf6;
+  }
+  body{
+    background-color: #f2dbba;
+  }
+  .hero{
+      background: url('dryfruit-bg.jpg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  }
+  body { font-family: Arial, sans-serif; background: #f9f5f0; }
+    .container { width: 80%; margin: auto; }
+    .controls { margin-bottom: 20px; }
+    .controls input, .controls select { padding: 8px; margin-right: 10px; }
+    .product { border: 1px solid #ccc; padding: 15px; margin: 10px 0; background: white; }
+    .cart { background: #fff3cd; padding: 10px; margin-top: 20px; }
+    .cart ul { list-style: none; padding: 0; }
+    .cart li { margin-bottom: 8px; }
+    .remove-btn { background: red; color: white; border: none; padding: 4px 8px; cursor: pointer}
+</style>
+<body>
+  <div class="container-fluid">
+    <div class="row">
+        <div class="col-lg-12">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <img class="hh" src="pNarJy-removebg-preview.png" alt="">
+    <a class="navbar-brand text-warning" href="index.html">Golden Harvest</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active hover:underline" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="about.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="product.html">Products</a></li>
+        <li class="nav-item">
+          <a class="nav-link active" href="contact.html" tabindex="-1" aria-disabled="true">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input id="searchInput" type="text" placeholder="Search Dry Fruit..." aria-label="Search" class="form-control me-2">
+        <button onclick="checkDryFruit()" class="btn btn-outline-warning" type="submit">Search</button>
+        <button type="button" class="btn btn-outline-warning"data-bs-toggle="modal" data-bs-target="#exampleModal" data-bs-whatever="@mdo">Login</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">New message</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="recipient-name" class="col-form-label">User-name:</label>
+            <input type="text" class="form-control" id="user-name">
+          </div>
+          <div class="mb-3">
+            <label for="password" class="col-form-label">E-mail:</label>
+            <input type="text" class="form-control" id="e-mail">
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Sign up</button>
+        <button type="button" class="btn btn-primary">Login</button>
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+    </div>
+    <div class="row mt-5" >
+      <div class="col-lg-12">
+       <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://static.vecteezy.com/system/resources/previews/002/248/503/non_2x/various-dried-fruits-and-nuts-on-a-wooden-background-free-photo.jpg" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://c8.alamy.com/comp/G36TCR/mixed-nuts-and-dry-fruits-isolated-on-white-background-G36TCR.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://static.vecteezy.com/system/resources/previews/028/672/259/non_2x/assorted-nuts-and-dried-fruit-background-organic-food-in-wooden-bowls-top-view-ai-generated-photo.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+      </div>
+    </div>
+
+      <section class="hero">
+    <h1 style="color: #8b4513;">Premium Quality Dry Fruits</h1>
+    <p style="color: #b5651d;">Healthy, Natural, and Fresh from the Harvest</p>
+    <a href="product.html"class="btn btn-outline-warning">Shop Now</a>
+  </section>
+    <div class="row mt-5">
+      <div class="col-lg-3">
+        <div class="card" style="width: 18rem;">
+  <img src="data:image/jpeg;base64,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" class="card-img-top" alt="Almonds">
+  <div class="card-body">
+    <h5 class="card-title">Almonds</h5>
+    <p class="card-text">Almonds support heart health and glowing skin.</p>
+    <a href="almond.html" class="btn btn-outline-warning">Nutritions</a>
+  </div>
+</div>
+      </div>
+      <div class="col-lg-3">
+      <div class="card" style="width: 18rem;">
+  <img src="https://media.istockphoto.com/id/470795758/photo/bowl-of-halved-cashew-nuts-in-a-wooden-bowl.jpg?s=612x612&w=0&k=20&c=X7fr4wCs0oF0z9rn3XIUXYpn8hJ1wt-1MpNbgAGJnIY=" class="card-img-top" alt="Cashews">
+  <div class="card-body">
+    <h5 class="card-title">Cashews</h5>
+    <p class="card-text">Cashews add a rich, nutty flavor to both sweet and savory dishes.</p>
+    <a href="cashews.html" class="btn btn-outline-warning">Nutritions</a>
+  </div>
+</div>
+</div>
+<div class="col-lg-3">
+<div class="card" style="width: 18rem;">
+  <img src="https://healthwire.pk/wp-content/uploads/2022/07/benefits-of-dates-for-women-840x480.jpg" class="card-img-top" alt="Dates">
+  <div class="card-body">
+    <h5 class="card-title">Dates</h5>
+    <p class="card-text">Dates are naturally sweet fruits packed with energy and nutrients.</p>
+    <a href="dates.html" class="btn btn-outline-warning">Nutritions</a>
+  </div>
+</div>
+</div>
+<div class="col-lg-3">
+<div class="card" style="width: 18rem;">
+  <img src="https://t3.ftcdn.net/jpg/04/40/06/64/360_F_440066462_H42tbXmN6iECXfJaS9Bws5ET0HPug2Jo.jpg" class="card-img-top" alt="Figs">
+  <div class="card-body">
+    <h5 class="card-title">Figs</h5>
+    <p class="card-text">Full of iron and calcium, figs strengthen bones naturally</p>
+    <a href="figs.html" class="btn btn-outline-warning">Nutritions</a>
+  </div>
+</div>
+</div>
+</div>
+<div class="row mt-3">
+  <div class="col-lg-3">
+    <div class="card" style="width: 18rem;">
+  <img src="https://media.istockphoto.com/id/856703564/photo/hazelnut.jpg?s=612x612&w=0&k=20&c=QyW9AGvelUGwWOf3CcNbRu1nxOBKA2MIb5NUiId2wpk=" class="card-img-top" alt="Hazel Nut">
+  <div class="card-body">
+    <h5 class="card-title">Hazel Nuts</h5>
+    <p class="card-text">Rich in vitamin E, hazelnuts promote glowing skin.</p>
+    <a href="hazel.html" class="btn btn-outline-warning">Nutritions</a>
+  </div>
+</div>
+  </div>
+   <div class="col-lg-3">
+    <div class="card" style="width: 18rem;">
+  <img src="https://media.istockphoto.com/id/812495046/photo/pistachios.jpg?s=612x612&w=0&k=20&c=Jr0RwI-JXX_k8k0KaM4E7yFLfl4Sn4KaCCunaNPLSLc=" class="card-img-top" alt="Pistachios">
+  <div class="card-body">
+    <h5 class="card-title">Pistachious</h5>
+    <p class="card-text">Pistachios are crunchy green nuts packed with protein and fiber.</p>
+    <a href="pista.html" class="btn btn-outline-warning">Nutritions</a>
+  </div>
+</div>
+  </div>
+   <div class="col-lg-3">
+    <div class="card" style="width: 18rem;">
+  <img src="https://www.netmeds.com/images/cms/wysiwyg/blog/2019/08/pinenuts_big_898.jpg" class="card-img-top" alt="Pine nuts">
+  <div class="card-body">
+    <h5 class="card-title">Pine Nuts</h5>
+    <p class="card-text">Pine Nut is a premium dry fruit known for its rich taste.</p>
+    <a href="pinenut.html" class="btn btn-outline-warning">Nutritions</a>
+  </div>
+</div>
+  </div>
+   <div class="col-lg-3">
+    <div class="card" style="width: 18rem;">
+  <img src="data:image/jpeg;base64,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" class="card-img-top" alt="Wallnuts ">
+  <div class="card-body">
+    <h5 class="card-title">Wallnuts</h5>
+    <p class="card-text">Eating walnuts daily supports heart and brain health.</p>
+    <a href="wallnut.html" class="btn btn-outline-warning">Nutritions</a>
+  </div>
+</div>
+  </div>
+</div>
+  </div>
+  <!-- Footer Section -->
+   <br><br><br>
+<footer style="background-color: #64310d; color: #fff; padding: 40px 0; font-family: Arial, sans-serif;">
+  <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; padding: 0 20px;">
+    
+    <!-- About -->
+    <div style="flex: 1 1 250px; margin-bottom: 20px;">
+      <h3 style="color: #fb8d2d;">Golden Harvest</h3>
+      <p style="color: white;">Premium quality dry fruits sourced from the best farms.</p>
+      <p style="color:white;">Taste the freshness and nutrition in every bite.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div style="flex: 1 1 200px; margin-bottom: 20px;">
+      <h4 style="color: #fb8d2d;">Quick Links</h4>
+      <ul style="list-style: none; padding: 0;">
+        <li><a href="index.html" style="color: white; text-decoration: none;">Home</a></li>
+        <li><a href="about.html" style="color: white;; text-decoration: none;">About Us</a></li>
+        <li><a href="product.html" style="color: white;; text-decoration: none;">Our Products</a></li>
+        <li><a href="contact.html" style="color: white;; text-decoration: none;">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div style="flex: 1 1 250px; margin-bottom: 20px;">
+      <h4 style="color:#fb8d2d;">Contact Us</h4>
+      <p style="color: white;">Email: support@goldenharvest.com</p>
+      <p style="color: white;">Phone: +92 300 1234567</p>
+     <a href="https://maps.app.goo.gl/nhKkk4RStec2HFM39" target="_blank" style="color: white; text-decoration: none;">Location: Karachi, Pakistan</a>
+    </div>
+
+    <!-- Social Media -->
+    <div style="flex: 1 1 200px; margin-bottom: 20px;">
+      <h4 style="color: #fb8d2d;">Follow Us</h4>
+      <a href="https://www.facebook.com/" target="_blank" style="margin-right: 10px; color: white;">Facebook</a>
+      <a href="https://www.instagram.com/" target="_blank" style="margin-right: 10px; color: white;">Instagram</a>
+      <a href="https://x.com/" target="_blank" style="color: white;">Twitter</a>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div style="text-align: center; padding-top: 20px; border-top: 1px solid #444;">
+    <p style="margin: 0;">&copy; 2025 Golden Harvest. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+function checkDryFruit() {
+    // List of available dry fruits in lowercase
+    const availableDryFruits = [
+      "almonds",
+      "cashews",
+      "figs",
+      "pistachios",
+      "dates",
+      "hazelnuts",
+      "pine nuts",
+      "walnuts"
+    ];
+
+    // Get user input and convert to lowercase
+    const userInput = document.getElementById("searchInput").value.toLowerCase().trim();
+
+    // Check if the input is in the list
+    const found = availableDryFruits.includes(userInput);
+
+    if (!found) {
+      alert("Sorry, this dry fruit is not available on our website.");
+    } else {
+      alert("Yes! " + userInput + " is available.");
+    }
+  }
+</script>
+</body>
+</html>
